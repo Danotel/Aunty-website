@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Loving Memory | Johnathan Oparaocha</title>
+    <link rel="stylesheet" href="tribute.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+    </style>
+</head>
+<body>
+    <!-- NAVIGATION section -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-dove"></i>
+                <span>In Loving Memory</span>
+            </div>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#life-story" class="nav-link">Life Story</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#videos" class="nav-link">Videos</a>
+                <a href="#tributes" class="nav-link">Tributes</a>
+                <a href="#service" class="nav-link">Service</a>
+                <a href="#legacy" class="nav-link">Legacy</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- home section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <img id="hero-image" src="old.jpg" alt="Memorial Portrait" class="hero-bg">
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-name" id="hero-name">Johnathan ewe agu</h1>
+                <div class="dates">
+                    <span id="birth-date">March 15, 1965</span>
+                    <span class="dash">—</span>
+                    <span id="death-date">May 12, 2025</span>
+                </div>
+                <p class="hero-quote" id="hero-quote">"A life well lived is a life that leaves beautiful footprints on the hearts of others."</p>
+                
+                <button onclick="document.getElementById('tributes').scrollIntoView({ behavior: 'smooth' })" 
+                        class="cta-button">
+                    <i class="fas fa-heart"></i>
+                    Leave a Tribute
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- LIFE STORY -->
+    <section id="life-story" class="section">
+        <div class="section-header">
+            <h2>His Life Story</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="biography">
+            <p id="bio-text">Johnathan Chukwuemeka Oparaocha was a devoted husband, father, and pillar of his community. Born in Port Harcourt, he dedicated his life to education, family, and service. He touched countless lives through his wisdom, kindness, and unwavering faith.</p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">1965</div>
+                <div class="timeline-content">
+                    <h3>Born in Port Harcourt</h3>
+                    <p>Entered this world surrounded by love.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">1988</div>
+                <div class="timeline-content">
+                    <h3>Married His Beloved</h3>
+                    <p>Began a beautiful journey with Adaeze.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">1995</div>
+                <div class="timeline-content">
+                    <h3>Founded Community School</h3>
+                    <p>Impacted generations through education.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2025</div>
+                <div class="timeline-content">
+                    <h3>Returned Home</h3>
+                    <p>Peacefully passed into eternal rest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section bg-light">
+        <div class="section-header">
+            <h2>Precious Memories</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- VIDEO MEMORIES -->
+    <section id="videos" class="section">
+        <div class="section-header">
+            <h2>Video Memories</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="videos-grid">
+            <div class="video-card">
+                <iframe src="https://www.youtube.com/embed/dQw4w9wgxcq" title="Family Celebration" frameborder="0" allowfullscreen></iframe>
+                <h3>Family Celebration 2023</h3>
+            </div>
+            <div class="video-card">
+                <iframe src="https://www.youtube.com/embed/3JZ_D3ELwOQ" title="Wisdom Talk" frameborder="0" allowfullscreen></iframe>
+                <h3>Words of Wisdom</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRIBUTES -->
+    <section id="tributes" class="section bg-light">
+        <div class="section-header">
+            <h2>Tributes &amp; Condolences</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="tribute-form-container">
+            <form id="tribute-form" class="tribute-form">
+                <input type="text" id="tribute-name" placeholder="Your Name" required>
+                <input type="text" id="tribute-relationship" placeholder="Relationship (e.g., Friend, Colleague)" required>
+                <textarea id="tribute-message" placeholder="Share your memories..." required></textarea>
+                <button type="submit" class="submit-btn">Share Tribute</button>
+            </form>
+        </div>
+
+        <div class="tributes-display" id="tributes-display">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- SERVICE INFORMATION -->
+    <section id="service" class="section">
+        <div class="section-header">
+            <h2>Service Information</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="service-grid">
+            <div class="info-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Date</h3>
+                <p id="service-date">Saturday, June 14, 2025</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h3>Time</h3>
+                <p id="service-time">10:00 AM</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Location</h3>
+                <p id="service-location">St. Paul Cathedral, Port Harcourt</p>
+            </div>
+        </div>
+        
+        <div class="map-placeholder">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.123456789!2d7.012345!3d4.812345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDQ4JzQ0LjQiTiA3wrAwMCczNC4wIkU!5e0!3m2!1sen!2sng!4v123456789" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+       </iframe>
+        </div>
+    </section>
+
+    <!-- LEGACY -->
+    <section id="legacy" class="section bg-light">
+        <div class="section-header">
+            <h2>His Enduring Legacy</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="legacy-grid">
+            <div class="legacy-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Education</h3>
+                <p>Founded schools that educated over 2,000 children.</p>
+            </div>
+            <div class="legacy-card">
+                <i class="fas fa-users"></i>
+                <h3>Family</h3>
+                <p>Loving husband and father of three wonderful children.</p>
+            </div>
+            <div class="legacy-card">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h3>Community</h3>
+                <p>Touched countless lives with generosity and wisdom.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="section-header">
+            <h2>Contact &amp; Family</h2>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p><strong>Family Email:</strong> <a href="mailto:family@oparaocha.com" id="family-email">family@oparaocha.com</a></p>
+                <p><strong>Phone:</strong> <span id="family-phone">+234 803 123 4567</span></p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p class="memorial-text">"Gone from our sight, but never from our hearts."</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#tributes">Tributes</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+            <p class="copyright">&copy; 2026 In Loving Memory of Johnathan Oparaocha. All Rights Reserved.</p>
+        </div>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- ADMIN MODAL -->
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <h2>Admin Access</h2>
+            <input type="password" id="admin-password" placeholder="Password">
+            <button onclick="loginAdmin()">Login</button>
+            <button onclick="closeAdminModal()" class="cancel-btn">Cancel</button>
+            
+            <div id="admin-dashboard" class="admin-dashboard hidden">
+                <h3>Manage Tributes</h3>
+                <button onclick="clearAllTributes()" class="danger-btn">Delete All Tributes</button>
+                <div id="admin-tributes-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="tribute.js"></script>
+</body>
+</html>
